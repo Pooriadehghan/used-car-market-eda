@@ -182,7 +182,7 @@ used-car-market-eda/
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/used-car-market-eda.git
+git clone https://github.com/Pooriadehghan/used-car-market-eda.git
 ```
 
 Navigate to the project directory:
