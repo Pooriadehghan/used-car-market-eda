@@ -1,20 +1,7 @@
-<div align="center">
-
 # 🚗 Used Car Market Analysis
-
 ### Exploratory Data Analysis of the US Used Car Market
 
-Analyzing used car listings to uncover pricing patterns, market trends, and relationships between vehicle characteristics and asking prices.
-
-<br>
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
-![Status](https://img.shields.io/badge/Status-In%20Progress-orange?style=for-the-badge)
-
-</div>
+An exploratory data analysis project focused on Craigslist used vehicle listings in the United States. The project examines asking price distributions, manufacturer trends, vehicle characteristics, geographical differences, and relationships between numerical variables using Python and interactive visualizations.
 
 ---
 
@@ -23,64 +10,77 @@ Analyzing used car listings to uncover pricing patterns, market trends, and rela
 - [About the Project](#-about-the-project)
 - [Project Objectives](#-project-objectives)
 - [Dataset](#-dataset)
-- [Technologies & Libraries](#-technologies--libraries)
+- [Technologies and Libraries](#-technologies-and-libraries)
 - [Project Workflow](#-project-workflow)
 - [Research Questions](#-research-questions)
+- [Exploratory Data Analysis](#-exploratory-data-analysis)
 - [Statistical Analysis](#-statistical-analysis)
-- [Visualizations](#-visualizations)
+- [Key Findings](#-key-findings)
+- [Limitations](#-limitations)
 - [Project Structure](#-project-structure)
-- [Installation](#-installation)
-- [Expected Outcomes](#-expected-outcomes)
+- [Installation and Usage](#-installation-and-usage)
 
 ---
 
 ## 📖 About the Project
 
-This project focuses on exploring the US used car market through a comprehensive **Exploratory Data Analysis (EDA)**.
+This project explores the US used car market using vehicle listings collected from Craigslist.
 
-Using a large collection of vehicle listings from Craigslist, the project investigates how different vehicle characteristics are associated with asking prices.
+The analysis follows a structured data analysis workflow, including data exploration, cleaning, missing value handling, feature engineering, exploratory data analysis, statistical testing, and interpretation of results.
 
-The analysis covers data cleaning, descriptive statistics, data visualization, correlation analysis, and inferential statistical testing.
+The main objective is to understand how vehicle characteristics and listing locations are associated with advertised asking prices.
 
-The ultimate goal is to identify meaningful patterns in the used car market and present data-driven insights supported by statistical evidence.
+All findings are based on the available listing data and should not be interpreted as actual vehicle transaction prices.
+
+---
 
 ## 🎯 Project Objectives
 
-- Understand the distribution of used car prices.
-- Investigate the relationship between vehicle characteristics and asking prices.
-- Identify pricing differences across manufacturers and vehicle categories.
-- Explore mileage, vehicle age, fuel type, condition, and transmission.
-- Detect missing values, duplicates, and potential outliers.
-- Apply statistical tests to evaluate observed differences and relationships.
-- Communicate findings through interactive visualizations.
+- Examine the distribution of used vehicle asking prices.
+- Identify the most frequently listed vehicle manufacturers.
+- Investigate relationships between vehicle age, mileage, and asking prices.
+- Compare asking prices across vehicle conditions, fuel types, and transmission types.
+- Explore geographical differences in vehicle asking prices.
+- Examine correlations between numerical variables.
+- Apply appropriate statistical methods while considering their assumptions.
+- Present findings through interactive Plotly visualizations.
+
+---
 
 ## 📂 Dataset
 
 **Dataset:** Craigslist Cars & Trucks  
-**Source:** Austin Reese – Kaggle  
-**Original Size:** Approximately 426,880 records and 26 columns.
+**Source:** Austin Reese — Kaggle  
+**Version:** 11
 
-🔗 [Access the Dataset on Kaggle](https://www.kaggle.com/datasets/austinreese/craigslist-carstrucks-data)
+[Access the dataset on Kaggle](https://www.kaggle.com/datasets/austinreese/craigslist-carstrucks-data)
 
-The dataset contains information about used vehicle listings across different US states, including:
+The original dataset used in this project contains:
+
+- **295,451 rows**
+- **41 columns**
+
+The dataset includes information about vehicle listings across the United States, such as:
 
 - Price
 - Manufacturer
 - Model
 - Year
 - Condition
-- Fuel Type
+- Fuel type
 - Odometer
 - Transmission
-- Drive Type
-- Vehicle Type
+- Drive type
+- Vehicle type
 - Location
 
-> **Important:** The dataset contains advertised asking prices, not verified final transaction prices. Therefore, the findings describe patterns in vehicle listings rather than actual completed sales.
+The dataset is not included in this GitHub repository because of its size. It is downloaded separately and loaded locally during the analysis.
 
-The original dataset will be downloaded and processed using Python. The cleaned dataset will be generated separately after the data preparation stage.
+> **Important:** The dataset contains advertised asking prices rather than verified transaction prices. Therefore, the findings describe listing market patterns, not actual completed sales.
 
-## 🛠 Technologies & Libraries
+---
+
+## 🛠 Technologies and Libraries
 
 | Technology | Purpose |
 |---|---|
@@ -91,137 +91,176 @@ The original dataset will be downloaded and processed using Python. The cleaned 
 | Plotly Graph Objects | Advanced interactive charts |
 | SciPy | Statistical analysis and hypothesis testing |
 | Scikit-learn | Data preprocessing and scaling |
+| KaggleHub | Dataset retrieval |
 | Jupyter Notebook | Interactive analysis environment |
+
+---
 
 ## 🔄 Project Workflow
 
-The project follows a structured data analysis workflow:
+The project is organized into the following stages:
 
-1. **Project Setup** – Define the project structure and objectives.
-2. **Data Loading** – Download and import the original dataset.
-3. **Data Exploration** – Examine dataset dimensions, columns, data types, and descriptive statistics.
-4. **Data Cleaning** – Identify duplicates, invalid values, and potential outliers.
-5. **Missing Value Handling** – Investigate and handle missing observations.
-6. **Data Standardization** – Standardize column names and categorical values.
-7. **Feature Engineering** – Create useful variables such as vehicle age.
-8. **Exploratory Data Analysis** – Investigate patterns and relationships.
-9. **Statistical Analysis** – Perform appropriate inferential statistical tests.
-10. **Data Visualization** – Build interactive charts using Plotly.
-11. **Results & Conclusions** – Interpret findings and summarize insights.
-12. **Final Documentation** – Organize the notebook and project outputs.
+1. Introduction and project setup
+2. Importing libraries
+3. Loading the dataset
+4. Initial data exploration
+5. Data cleaning
+6. Handling missing values
+7. Data standardization
+8. Feature engineering
+9. Defining research questions
+10. Exploratory data analysis
+11. Inferential statistical analysis
+12. Findings and conclusions
+13. Final summary
+
+---
 
 ## 🔍 Research Questions
 
-The analysis will investigate the following questions:
+The analysis addresses nine main research questions:
 
-1. How are used car asking prices distributed?
-2. Which manufacturers have the highest number of listings?
-3. Which manufacturers have the highest average and median asking prices?
-4. How is vehicle age associated with asking price?
-5. What is the relationship between mileage and asking price?
-6. Does vehicle condition relate to asking price?
-7. Are there differences in asking prices across fuel types?
-8. Is transmission type associated with asking price?
-9. How do asking prices vary across US states?
-10. Which numerical variables have the strongest correlation with asking price?
+1. How are used vehicle asking prices distributed?
+2. Which manufacturers have the highest number of listings, and how do their asking prices compare?
+3. How is vehicle age associated with asking price?
+4. What is the relationship between mileage and asking price?
+5. How does vehicle condition relate to asking price?
+6. How do asking prices vary across fuel types?
+7. How do asking prices vary across transmission types?
+8. How do asking prices differ across US states and geographical regions?
+9. What relationships and correlations exist between the numerical variables?
 
-These questions may be refined after examining the actual dataset.
+---
 
-## 📊 Statistical Analysis
+## 📊 Exploratory Data Analysis
 
-In addition to descriptive statistics, the project will use inferential statistical methods to evaluate selected research questions.
+The exploratory analysis investigates the following areas:
 
-Potential statistical methods include:
+- **Price Distribution:** Examining price distributions, summary statistics, and extreme values.
+- **Manufacturer Analysis:** Comparing listing frequencies and asking prices across manufacturers.
+- **Vehicle Age:** Exploring how vehicle age relates to asking prices.
+- **Mileage Analysis:** Investigating the relationship between odometer readings, mileage per year, and asking prices.
+- **Condition Analysis:** Comparing asking prices across vehicle condition categories.
+- **Fuel Analysis:** Examining price differences across fuel types.
+- **Transmission Analysis:** Comparing asking prices across transmission categories.
+- **Geographical Analysis:** Investigating price variations across states and regions.
+- **Correlation Analysis:** Examining linear relationships between numerical variables.
 
-- **Independent Samples T-Test:** Comparing average prices between two independent groups.
-- **One-Way ANOVA:** Comparing average prices across multiple groups.
-- **Pearson Correlation:** Measuring linear relationships between numerical variables.
-- **Spearman Correlation:** Evaluating monotonic relationships between variables.
-- **Chi-Square Test:** Investigating associations between categorical variables.
+Interactive visualizations are primarily created using Plotly.
 
-The final selection of statistical tests will depend on the data characteristics and the assumptions of each method.
+---
 
-Where appropriate, effect sizes and practical significance will be considered alongside p-values.
+## 📐 Statistical Analysis
 
-## 📈 Visualizations
+The inferential statistical analysis focuses on examining the homogeneity of variances across independent vehicle groups.
 
-Interactive visualizations will be developed primarily with Plotly.
+The **Levene's test** is used to evaluate whether price variances are equal across categories of:
 
-Planned chart types include:
+- Vehicle condition
+- Fuel type
+- Transmission type
 
-- Histograms
-- Box Plots
-- Scatter Plots
-- Bar Charts
-- Pie Charts
-- Violin Plots
-- Correlation Heatmaps
+The tests are conducted using both original and logarithmically transformed prices.
 
-All visualizations will be selected according to the analytical questions they are intended to answer.
+The results indicate that the equal-variance assumption is violated across all three comparisons, even after logarithmic transformation.
+
+Consequently, conventional one-way ANOVA was not applied. The final interpretation distinguishes descriptive group differences from statistically supported inferential conclusions.
+
+Pearson correlation is also used in the exploratory analysis to measure linear relationships between numerical variables.
+
+---
+
+## 💡 Key Findings
+
+The analysis highlights several patterns in the used car listings:
+
+- Vehicle asking prices are strongly right-skewed.
+- Ford is the most frequently listed manufacturer in the dataset.
+- Asking prices generally tend to be lower for older vehicles.
+- Odometer readings show a negative relationship with asking prices.
+- Asking prices vary considerably across vehicle condition, fuel, and transmission categories.
+- Geographical differences are observable across states and metropolitan regions.
+- The relationship between mileage per year and asking price is considerably weaker than the relationship between total odometer readings and asking price.
+
+These findings describe associations and observed patterns rather than causal relationships.
+
+---
+
+## ⚠️ Limitations
+
+Several limitations should be considered when interpreting the results:
+
+- Asking prices may differ from actual transaction prices.
+- The dataset contains missing values and potentially inaccurate listings.
+- Some vehicle categories have substantially different sample sizes.
+- Price distributions are highly skewed.
+- Levene's test indicates unequal variances across the examined groups.
+- Pearson correlation measures linear relationships and does not establish causation.
+- The dataset represents a particular collection of Craigslist listings and may not fully represent the entire US used car market.
+
+---
 
 ## 📁 Project Structure
 
 ```text
 used-car-market-eda/
 │
-├── data/
-│   └── cleaned_data.csv
-│
 ├── notebooks/
 │   └── used_car_market_analysis.ipynb
-│
-├── plots/
 │
 ├── README.md
 ├── requirements.txt
 └── .gitignore
 ```
 
-## ⚙️ Installation
+The dataset is stored locally in the `data/` directory and is excluded from version control.
 
-Clone the repository:
+---
+
+## ⚙️ Installation and Usage
+
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/Pooriadehghan/used-car-market-eda.git
 ```
 
-Navigate to the project directory:
+### 2. Navigate to the project directory
 
 ```bash
 cd used-car-market-eda
 ```
 
-Install the required libraries:
+### 3. Install the required libraries
 
 ```bash
 pip install -r requirements.txt
 ```
 
-Open Jupyter Notebook:
+### 4. Launch Jupyter Notebook
 
 ```bash
 jupyter notebook
 ```
 
-## 🏁 Expected Outcomes
+### 5. Open the analysis notebook
 
-By the end of this project, we aim to:
+Navigate to:
 
-- Develop a cleaned and structured dataset.
-- Understand the main characteristics of the US used car listing market.
-- Identify important relationships between vehicle features and asking prices.
-- Evaluate selected hypotheses using statistical tests.
-- Create interactive and informative visualizations.
-- Present clear, evidence-based conclusions.
+```text
+notebooks/used_car_market_analysis.ipynb
+```
+
+Follow the notebook cells sequentially to reproduce the analysis.
+
+The dataset can be downloaded using KaggleHub or loaded from the local `data/vehicles.csv` file.
 
 ---
 
-<div align="center">
+## 📌 Project Status
 
-### 📌 Project Status: In Progress
+**Final review in progress**
 
-**Built with Python, Pandas, Plotly & Statistical Analysis**
+Built with Python, Pandas, NumPy, Plotly, SciPy, and Scikit-learn.
 
-*Turning raw vehicle listings into meaningful insights.*
-
-</div>
+Turning raw vehicle listings into meaningful market insights.
